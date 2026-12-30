@@ -37,10 +37,3 @@ npm run build
 
 The original page structure, branding and colour scheme have been retained. Small updates include responsive layout rules, active navigation, corrected JSX and icon classes, disabled illustrative controls, demo profile names, temporary goal and journal interactions, a navigation test and Netlify configuration. External project links are disabled pending verification. Original image assets remain in the repository; verify permission to publish them, particularly profile images and logos.
 
-## Deployment
-
-Import the repository into Netlify, using the folder containing `package.json` as the base directory. The included `netlify.toml` sets Node 22, `npm run build`, the `build` publish directory and the SPA fallback. No environment variables or backend are needed. Review the preview before publishing.
-
-## Validation and screenshots
-
-The maintenance environment could not resolve the npm registry, so dependency installation, runtime tests and the production build could not be completed here. Screenshots have not been fabricated. After installing dependencies, run the app and capture the profile, mentoring, exploration, reflections, journal and account pages in a browser. The embedded YouTube video requires network access. The existing CRA toolchain is retained rather than migrated.
